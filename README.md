@@ -120,7 +120,7 @@ Edit `src/config.json` to customize:
   },
   "output": {
     "directory": "~/Documents/multiCAD Exports",
-    "allow_arbitrary_paths": true
+    "allow_arbitrary_paths": false
   }
 }
 ```
